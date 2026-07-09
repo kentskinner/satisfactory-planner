@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Game data — copy from the game install, see README
+Docs.json
+Docs_formatted.json
+Docs_utf-8.json
+docs_1.2_utf-8.json
+MapData.json
+items.json
+recipes.json
+
+# Third-party libraries — see their upstream repos
+msagljs/
+python.ForceBundle/
+
+# Old graph outputs and scratch
+*.gephi
+*.gexf
+*.dot
+blueprints.lnk
