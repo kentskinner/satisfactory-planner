@@ -1,5 +1,15 @@
 # Satisfactory Factory Planner
 
+> **Status: working experiment, shelved at a good stopping point.**
+> This is research code exploring the *planning problem* — placement,
+> routing, and scheduling — not a packaged tool. Everything described
+> below runs and produces the outputs shown, but expect hardcoded paths
+> and a script-driven workflow, and the plan has not been verified inside
+> the game. If you want an interactive production calculator, use
+> [Satisfactory Tools](https://www.satisfactorytools.com/) or
+> [Satisfactory Calculator](https://satisfactory-calculator.com/); this
+> project tackles the layout and build-scheduling questions those don't.
+
 A planner that designs a complete endgame factory for
 [Satisfactory](https://www.satisfactorygame.com/): what to build, how many
 machines, where to place them on a grid, and how to route every belt through
@@ -91,8 +101,8 @@ completion-time optimizer — was designed and implemented across pair
 programming sessions with Claude (Anthropic's coding agent), building on
 the 2023 parsing work. The problem framing, design decisions, and "what
 should it optimize for" came out of the conversation; the code was largely
-written by the agent, reviewed and directed by me. `IDEAS.md` tracks the
-roadmap (Somersloop allocation, multi-phase build ordering, 3D
-visualization).
+written by the agent, reviewed and directed by me. `IDEAS.md` collects
+possible future directions (Somersloop allocation, multi-phase build
+ordering, 3D visualization).
 
 Not affiliated with Coffee Stain Studios. Game data belongs to them.
